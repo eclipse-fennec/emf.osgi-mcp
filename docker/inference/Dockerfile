@@ -39,7 +39,7 @@ RUN set -eux; \
 # the jar, so it stays root-owned - readable, not writable, for uid 65532.
 COPY content/inference.runtime_docker.jar "${RUNTIME_JAR}"
 
-FROM gcr.io/distroless/java21-debian12:nonroot
+FROM gcr.io/distroless/java21-debian13:nonroot
 
 ARG APP_HOME
 ARG WORK_DIR
