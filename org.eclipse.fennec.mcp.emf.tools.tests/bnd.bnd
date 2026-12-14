@@ -26,4 +26,4 @@ Bundle-Description: Guards that the EMF model tools activate under OSGi and addr
 
 Private-Package: org.eclipse.fennec.mcp.emf.tools.tests
 
-Bundle-Version: 1.0.0.SNAPSHOT
+Bundle-Version: ${base-version}.SNAPSHOT
