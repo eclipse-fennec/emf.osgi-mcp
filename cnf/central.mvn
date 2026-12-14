@@ -146,9 +146,9 @@ org.slf4j:slf4j-simple:2.0.17
 
 org.apache.commons:commons-lang3:3.12.0
 
-org.eclipse.fennec.bnd:org.eclipse.fennec.bnd.library:0.0.10
-org.eclipse.fennec.bnd:org.eclipse.fennec.jacoco.bnd.library:0.0.10
-org.eclipse.fennec.bnd:org.eclipse.fennec.osgitest.bnd.library:0.0.10
+org.eclipse.fennec.bnd:org.eclipse.fennec.bnd.library:0.1.0-SNAPSHOT
+org.eclipse.fennec.bnd:org.eclipse.fennec.jacoco.bnd.library:0.1.0-SNAPSHOT
+org.eclipse.fennec.bnd:org.eclipse.fennec.osgitest.bnd.library:0.1.0-SNAPSHOT
 # The metadata model and service API moved into emf.osgi (donor repo
 # emf.model.metadata is retired), so the fennecEMF library now carries
 # org.eclipse.fennec.emf.osgi.metadata alongside emf.osgi.api.
@@ -186,15 +186,15 @@ com.networknt:json-schema-validator:3.0.9
 org.snakeyaml:snakeyaml-engine:2.10
 com.ethlo.time:itu:1.17.0
 com.nimbusds:nimbus-jose-jwt:10.3.1
-org.eclipse.fennec.util:org.eclipse.fennec.service.api:1.0.0-SNAPSHOT
+org.eclipse.fennec.util:org.eclipse.fennec.service.api:0.1.0-SNAPSHOT
 
 #time4j
 net.time4j:time4j-calendar:4.38
 net.time4j:time4j-base:5.9.4
 
-org.eclipse.fennec.util:org.eclipse.fennec.openapi.osgi:1.0.0-SNAPSHOT
-org.eclipse.fennec.util:org.eclipse.fennec.openapi.client:1.0.0-SNAPSHOT
-org.eclipse.fennec.util:org.eclipse.fennec.openapi.ecore:1.0.0-SNAPSHOT
+org.eclipse.fennec.util:org.eclipse.fennec.openapi.osgi:0.1.0-SNAPSHOT
+org.eclipse.fennec.util:org.eclipse.fennec.openapi.client:0.1.0-SNAPSHOT
+org.eclipse.fennec.util:org.eclipse.fennec.openapi.ecore:0.1.0-SNAPSHOT
 
 #Model Atlas Deps for Inference
 org.eclipse.fennec.model.atlas:org.eclipse.fennec.model.atlas.action.api:0.1.0-SNAPSHOT
